@@ -2,17 +2,17 @@
   <div class="overflow-hidden">
     <WordDecoration
       :word="'WP_CTF_2026'"
-      class="relative z-40 !mb-0 hidden xl:block text-terminal-secondary/50 text-base"
+      class="relative z-40 mb-0! hidden xl:block text-terminal-secondary/50 text-base"
     />
 
-    <div class="w-full relative overflow-hidden z-40 xl:!mt-6">
+    <div class="w-full relative overflow-hidden z-40 xl:mt-6!">
       <WordDecoration
         :mobile="true"
         :word="'WP_CTF_2026'"
         class="relative z-40 mb-5 xl:hidden text-terminal-secondary/50 text-base"
       />
       <div
-        class="inline-block w-screen xl:w-auto overflow-scroll xl:overflow-hidden text-nowrap !mt-0 hide-scrollbar"
+        class="inline-block w-screen xl:w-auto xl:overflow-hidden text-nowrap mt-0! hide-scrollbar"
       >
         <div
           :id="props.reelId"
@@ -37,7 +37,7 @@
                 :src="sponsor.src"
                 width="130"
                 height="60"
-                class="h-12 w-22 xl:h-14 xl:w-26 object-contain object-left"
+                class="h-12 xl:h-14 object-contain object-left"
                 :class="[
                   index === 0 && 'ml-5 xl:ml-10',
                   index === sponsorsList.length - 1 && 'mr-5 xl:mr-10'
@@ -49,7 +49,7 @@
       </div>
     </div>
 
-    <DashDecoration class="relative z-40 !mt-2 xl:!mt-2 text-terminal-secondary/50 text-base" />
+    <DashDecoration class="relative z-40 mt-2! xl:mt-2! text-terminal-secondary/50 text-base" />
   </div>
 </template>
 
@@ -108,6 +108,8 @@ const props = defineProps({
 </script>
 
 <style lang="postcss" scoped>
+@reference '../../assets/css/main.css';
+
 ::-webkit-scrollbar {
   display: none;
 }

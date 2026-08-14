@@ -22,7 +22,7 @@
           Event Rules
         </h2>
         <p
-          class="text-terminal-secondary text-xl !leading-tight mb-10 items-center hidden xl:flex text-shadow-glow-low"
+          class="text-terminal-secondary text-xl leading-tight! mb-10 items-center hidden xl:flex text-shadow-glow-low"
         >
           <span>Navigate Rules using keyboard arrows</span>
           <span class="relative rotate-90 text-2xl inline-block pl-4 pr-3">&gt;</span>
@@ -37,12 +37,12 @@
         class="col-span-4 xl:col-span-6 w-full flex justify-center text-shadow-glow-medium"
       >
         <div
-          class="terminal-box relative h-[fit-content] w-full text-terminal-text text-1.5xl xl:text-xl px-3 pb-4 pt-4 backdrop-blur-sm formatted-text font-terminal"
+          class="terminal-box relative h-[fit-content] w-full text-terminal-text text-1.5xl xl:text-xl px-3 pb-4 pt-4 backdrop-blur-xs formatted-text font-terminal"
         >
           <div class="horizontal-divider mb-2 hidden xl:block"></div>
 
           <div
-            class="grid grid-cols-12 text-terminal-text text-1.5xl xl:text-xl !leading-[1.2rem] pt-0.5 pb-1.5"
+            class="grid grid-cols-12 text-terminal-text text-1.5xl xl:text-xl leading-[1.2rem]! pt-0.5 pb-1.5"
           >
             <div class="col-span-12 grid grid-cols-12">
               <div class="col-span-3 xl:col-span-2 left-start">#</div>
@@ -58,16 +58,16 @@
           <div class="grid grid-cols-12 pt-1 xl:pb-2">
             <template v-for="rule in rules" :key="rule.id">
               <div
-                class="col-span-12 grid grid-cols-12 text-terminal-text text-1.5xl xl:text-xl !leading-[1.2rem]"
+                class="col-span-12 grid grid-cols-12 text-terminal-text text-1.5xl xl:text-xl leading-[1.2rem]!"
                 :class="
                   currentRuleIndex === rule.id &&
-                  'xl:bg-terminal-text xl:!text-black xl:cursor-pointer'
+                  'xl:bg-terminal-text xl:text-black! xl:cursor-pointer'
                 "
                 @mouseover="currentRuleIndex = rule.id"
               >
                 <div
                   class="col-span-3 xl:col-span-2 left-start"
-                  :class="currentRuleIndex === rule.id && 'xl:before:!hidden'"
+                  :class="currentRuleIndex === rule.id && 'xl:before:hidden!'"
                 >
                   {{ rule.id + 1 }}
                   <span class="text-black hidden xl:inline" v-if="currentRuleIndex === rule.id"
@@ -91,7 +91,7 @@
           <div class="horizontal-divider col-span-12 my-0 hidden xl:block"></div>
 
           <div class="grid grid-cols-12 text-terminal-text text-xl pb-2 xl:py-2">
-            <div class="col-span-12 grid grid-cols-12 !leading-[1.2rem]">
+            <div class="col-span-12 grid grid-cols-12 leading-[1.2rem]!">
               <div class="col-span-2 left-start hidden xl:block">
                 <br />
                 Description
@@ -114,10 +114,10 @@
                 </div>
               </div>
               <div
-                class="col-span-12 xl:col-span-4 flex flex-col left-start after:hidden xl:after:block right-end !px-2 pt-6 xl:pt-0"
+                class="col-span-12 xl:col-span-4 flex flex-col left-start after:hidden xl:after:block right-end px-2! pt-6 xl:pt-0"
               >
                 <pre
-                  class="flex-grow text-base xl:text-sm relative xl:bottom-[initial] -bottom-5 overflow-x-auto xl:overflow-x-visible"
+                  class="grow text-base xl:text-sm relative xl:bottom-[initial] -bottom-5 overflow-x-auto xl:overflow-x-visible"
                 >
  _       ___   _      __  __        __________
 | |     / (_) (_)____/ /_/ /_      /  _/_  __/
@@ -135,7 +135,7 @@
                   </pre>
                 <button
                   type="button"
-                  class="text-terminal-text text-xl h-[3.6rem] !leading-[1.2rem] horizontal-divider col-span-12 flex-shrink-0 items-center justify-center pt-8 pb-6 group hidden xl:flex text-shadow-glow-medium"
+                  class="text-terminal-text text-xl h-[3.6rem] leading-[1.2rem]! horizontal-divider col-span-12 shrink-0 items-center justify-center pt-8 pb-6 group hidden xl:flex text-shadow-glow-medium"
                   @click="scrollPageTo('register')"
                 >
                   <span>&gt;</span>
@@ -145,7 +145,7 @@
               </div>
             </div>
           </div>
-          <div class="horizontal-divider -mt-[0.1rem]"></div>
+          <div class="horizontal-divider mt-[-0.1rem]"></div>
         </div>
       </div>
     </div>
@@ -284,6 +284,8 @@ function scrollPageTo(target: string): void {
 </script>
 
 <style lang="postcss" scoped>
+@reference '../assets/css/main.css';
+
 .horizontal-divider {
   @apply w-full h-[1px] relative;
   &:before {

@@ -23,6 +23,7 @@ export default defineConfig({
     }
   },
   build: {
-    target: ["es2020", "edge88", "firefox78", "chrome87", "safari14"],
+    // Tailwind v4 CSS needs @layer, color-mix() and @property.
+    target: ["es2022", "chrome111", "edge111", "firefox128", "safari16.4"],
   },
 })

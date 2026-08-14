@@ -90,7 +90,9 @@ onBeforeUnmount(() => {
 </script>
 
 <style lang="postcss" scoped>
+@reference '../../assets/css/main.css';
+
 .element:first-child {
-  @apply !opacity-0;
+  @apply opacity-0!;
 }
 </style>

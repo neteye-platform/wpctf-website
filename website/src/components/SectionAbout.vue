@@ -14,9 +14,9 @@
         </h2>
         <div class="w-full h-[19rem] flex justify-center text-shadow-glow-medium">
           <div
-            class="terminal-box relative w-full text-terminal-text text-1.5xl xl:text-xl px-5 pb-4 pt-4 !leading-none backdrop-blur-sm formatted-text font-terminal"
+            class="terminal-box relative w-full text-terminal-text text-1.5xl xl:text-xl px-5 pb-4 pt-4 leading-none! backdrop-blur-xs formatted-text font-terminal"
           >
-            <span id="about-text-1" class="!leading-[1.1] w-full block">
+            <span id="about-text-1" class="leading-[1.1]! w-full block">
               Every 1.0s: python -c "import datetime; print(datetime.datetime(<redacted
                 data="2026, 11, 28, 8, 0"
               />) - datetime.datetime.today()) <br /><br />
@@ -29,7 +29,7 @@
     </div>
 
     <div
-      class="grid grid-cols-4 xl:grid-cols-8 w-full relative xl:-mt-[14rem] sm:max-w-xl xl:max-w-full mx-auto"
+      class="grid grid-cols-4 xl:grid-cols-8 w-full relative xl:mt-[-14rem] sm:max-w-xl xl:max-w-full mx-auto"
     >
       <div class="hidden xl:block col-span-2"></div>
       <div class="col-span-4 xl:col-span-3 text-white flex flex-col gap-y-6 xl:gap-y-10 relative">
@@ -41,10 +41,10 @@
         </h2>
         <div class="w-full flex min-h-[30rem] xl:min-h-[34rem] justify-center">
           <div
-            class="terminal-box relative w-full text-terminal-text text-xl px-5 pb-4 pt-4 !leading-none backdrop-blur-sm formatted-text font-terminal text-shadow-glow-medium"
+            class="terminal-box relative w-full text-terminal-text text-xl px-5 pb-4 pt-4 leading-none! backdrop-blur-xs formatted-text font-terminal text-shadow-glow-medium"
           >
             <div>
-              <div id="about-text-2" class="!leading-[1.1] grid grid-cols-12">
+              <div id="about-text-2" class="leading-[1.1]! grid grid-cols-12">
                 <div class="col-span-4">WPCTF(1)</div>
                 <div class="col-span-4 text-center">General Event Manual</div>
                 <div class="col-span-4 text-end">WPCTF(1)</div>

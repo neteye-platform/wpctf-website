@@ -1,30 +1,30 @@
 @keyframes borderFlicker {
   0% {
-    @apply border-terminal-bg;
+    border-color: rgb(var(--terminal-primary));
   }
   10% {
-    @apply border-terminal-text/80;
+    border-color: rgb(var(--terminal-primary) / 0.8);
   }
   15% {
-    @apply border-terminal-bg;
+    border-color: rgb(var(--terminal-primary));
   }
   20% {
-    @apply border-terminal-text/80;
+    border-color: rgb(var(--terminal-primary) / 0.8);
   }
   50% {
-    @apply border-terminal-bg;
+    border-color: rgb(var(--terminal-primary));
   }
   55% {
-    @apply border-terminal-text/80;
+    border-color: rgb(var(--terminal-primary) / 0.8);
   }
   60% {
-    @apply border-terminal-bg;
+    border-color: rgb(var(--terminal-primary));
   }
   80% {
-    @apply border-terminal-text/80;
+    border-color: rgb(var(--terminal-primary) / 0.8);
   }
   90% {
-    @apply border-terminal-bg;
+    border-color: rgb(var(--terminal-primary));
   }
 }
 

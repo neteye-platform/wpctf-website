@@ -83,7 +83,7 @@
             </li>
             <li class="pt-9">
               <span
-                class="flex w-full text-terminal-main/50 text-1.5xl !leading-tight text-left text-shadow-glow-low"
+                class="flex w-full text-terminal-main/50 text-1.5xl leading-tight! text-left text-shadow-glow-low"
               >
                 © 2026 Würth IT Italy s.r.l.<br />VAT ID 01054690217
               </span>

@@ -1,9 +1,14 @@
 @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
-@import '_glitch.css';
 
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+/* Tailwind is imported in parts to keep _glitch.css before Preflight, where v3 put it. */
+@import 'tailwindcss/theme.css' layer(theme);
+@import './_glitch.css' layer(base);
+@import 'tailwindcss/preflight.css' layer(base);
+@import 'tailwindcss/utilities.css' layer(utilities);
+@import './theme.css';
+
+/* Keep the v3 behavior: v4 applies hover only on devices that support it. */
+@custom-variant hover (&:hover);
 
 @font-face {
   font-family: 'Sysfont';
@@ -17,7 +22,7 @@
   src: url('../webfonts/w95fa.woff2') format('woff2');
 }
 
-/* RGB channels so Tailwind opacity modifiers (e.g. text-terminal-text/30) keep working */
+/* RGB channels, so that component styles can use rgb(var(--terminal-primary) / <alpha>) */
 :root {
   --terminal-primary: 255 43 161;
   --terminal-secondary: 255 43 161;
@@ -26,92 +31,113 @@
   --section-bg: 45 25 36;
 }
 
-.bg-section {
-  background-color: rgb(var(--section-bg));
-}
+/* The first three rules restore Tailwind v3 Preflight defaults that v4 changed. */
+@layer base {
+  *,
+  ::after,
+  ::before,
+  ::backdrop,
+  ::file-selector-button {
+    border-color: #e5e7eb;
+  }
 
-.terminal-box {
-  @apply bg-terminal-accent/10 border border-terminal-accent/30;
-  box-shadow: inset 0px 0px 60px rgb(var(--terminal-accent) / 0.1);
-}
+  input::placeholder,
+  textarea::placeholder {
+    color: #9ca3af;
+  }
 
-body,
-html {
-  @apply bg-[#0F0F0F];
-  font-family: 'VT323', monospace;
-}
+  button:not(:disabled),
+  [role='button']:not(:disabled) {
+    cursor: pointer;
+  }
 
-body {
-  @apply flex flex-col;
-}
-
-#app {
-  @apply flex-grow;
-}
-
-@media (min-width: 1921px) {
   body,
   html {
-    font-size: clamp(1.0625rem, 0.75rem + 0.2604vw, 1.375rem);
+    @apply bg-[#0F0F0F];
+    font-family: 'VT323', monospace;
+  }
+
+  body {
+    @apply flex flex-col;
+  }
+
+  #app {
+    @apply grow;
+  }
+
+  @media (min-width: 1921px) {
+    body,
+    html {
+      font-size: clamp(1.0625rem, 0.75rem + 0.2604vw, 1.375rem);
+    }
+  }
+
+  @media (max-width: 1680px) {
+    body,
+    html {
+      font-size: 16px;
+    }
+  }
+
+  @media (max-width: 1536px) {
+    body,
+    html {
+      font-size: 15px;
+    }
+  }
+
+  @media (max-width: 1440px) {
+    body,
+    html {
+      font-size: 14px;
+    }
+  }
+
+  @media (max-width: 1366px) {
+    body,
+    html {
+      font-size: 13px;
+    }
   }
 }
 
-@media (max-width: 1680px) {
-  body,
-  html {
-    font-size: 16px;
-  }
-}
-
-@media (max-width: 1536px) {
-  body,
-  html {
-    font-size: 15px;
-  }
-}
-
-@media (max-width: 1440px) {
-  body,
-  html {
-    font-size: 14px;
-  }
-}
-
-@media (max-width: 1366px) {
-  body,
-  html {
-    font-size: 13px;
-  }
-}
-
-.hide-scrollbar::-webkit-scrollbar {
-  display: none;
-}
-
-.hide-scrollbar ::-moz-scrollbar {
-  display: none;
-}
-
-.hide-scrollbar {
+/* A utility, so that responsive variants such as xl:overflow-hidden still win, as in v3. */
+@utility hide-scrollbar {
   overflow: auto;
   -ms-overflow-style: none;
   scrollbar-color: transparent transparent; /*just hides the scrollbar for firefox */
+
+  &::-webkit-scrollbar {
+    display: none;
+  }
 }
 
-.dialogProviderInternalContainerStyle {
-  background: #ffffff;
-}
+/* After the generated utilities: on equal specificity these rules win over them, as in v3. */
+@layer utilities {
+  .bg-section {
+    background-color: rgb(var(--section-bg));
+  }
 
-h1,
-h2,
-p,
-h2,
-span,
-a,
-.text-terminal-glow,
-.text-terminal-text,
-.text-shadow-glow-medium,
-.text-shadow-glow-low,
-.text {
-  z-index: 999;
+  .terminal-box {
+    @apply bg-terminal-accent/10 border border-terminal-accent/30;
+    box-shadow: inset 0px 0px 60px rgb(var(--terminal-accent) / 0.1);
+  }
+
+  .dialogProviderInternalContainerStyle {
+    background: #ffffff;
+  }
+
+  h1,
+  h2,
+  p,
+  h2,
+  span,
+  a,
+  .text-terminal-glow,
+  .text-terminal-text,
+  .text-shadow-glow-medium,
+  .text-shadow-glow-low,
+  .text {
+    z-index: 999;
+  }
 }

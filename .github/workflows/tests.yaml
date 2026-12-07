@@ -72,14 +72,14 @@ jobs:
 
       - name: Install Playwright browsers
         working-directory: website
-        run: npx playwright install --with-deps chromium
+        run: npx playwright install --with-deps chromium firefox webkit
 
       - name: Run E2E tests
         working-directory: website
         env:
           CI: true
           BASE_URL: http://localhost:8080
-        run: npx playwright test --project=chromium
+        run: npx playwright test
 
       - name: Upload Playwright report
         if: ${{ !cancelled() }}

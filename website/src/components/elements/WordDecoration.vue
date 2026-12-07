@@ -11,10 +11,7 @@
       props.word
     }}___________________________________{{ props.word }}___________________________________
   </div>
-  <div
-    v-else
-    class="flex justify-center overflow-hidden text-nowrap text-lowcontrast-grey text-xl"
-  >
+  <div v-else class="flex justify-center overflow-hidden text-nowrap text-lowcontrast-grey text-xl">
     <span class="flex">
       ______________________________________________________________________________________________________________________________________________________________________________________{{
         props.word

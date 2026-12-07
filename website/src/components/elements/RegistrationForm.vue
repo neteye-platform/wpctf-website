@@ -17,7 +17,12 @@
         <div v-else class="text-start pt-7 pb-7">
           <div>[+] Access granted. You got it!</div>
           <div v-if="registrationLink" class="mt-4">
-            <a :href="registrationLink" target="_blank" rel="noopener" class="hover:text-white underline">
+            <a
+              :href="registrationLink"
+              target="_blank"
+              rel="noopener"
+              class="hover:text-white underline"
+            >
               Go to the registration >
             </a>
           </div>
@@ -37,9 +42,10 @@
     </div>
 
     <div class="text-terminal-secondary text-shadow-glow text-xl hint text-left hidden">
-      "Control can be an illusion. Sometimes you have to lose control to gain control. We're all living in a prison we can't see, touch, or smell. And if you want to break out, you have to break the rules." Mr.Robot
+      "Control can be an illusion. Sometimes you have to lose control to gain control. We're all
+      living in a prison we can't see, touch, or smell. And if you want to break out, you have to
+      break the rules." Mr.Robot
     </div>
-
   </div>
 </template>
 
@@ -54,7 +60,7 @@ const errorMessage = ref('')
 const registrationLink = ref('')
 const { cookies } = useCookies()
 const registrationTokenCookieName = 'registration-token'
-const registrationDomain = "https://2026.registration.wpctf.it"
+const registrationDomain = 'https://2026.registration.wpctf.it'
 
 const getAuthToken = async (): Promise<boolean> => {
   try {
@@ -180,9 +186,8 @@ onMounted(() => {
 
 <style lang="postcss">
 .hint {
-  max-width: 23.5rem
+  max-width: 23.5rem;
 }
-
 
 .left-start {
   @apply relative pl-4;

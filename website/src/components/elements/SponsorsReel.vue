@@ -18,30 +18,31 @@
           :id="props.reelId"
           class="w-auto text-nowrap space-x-16 md:space-x-20 lg:space-x-32 xl:space-x-44"
         >
-          <div class="relative z-10 inline-block" v-for="(sponsor, index) in sponsorsList" :key="index">
-            <a
-              :href="`/sponsors#${sponsor.id}`"
-              target="_self"
-            >
-            <span
-              class="text-terminal-secondary/80 uppercase text-base"
-              :class="[
-                index === 0 && 'ml-5 xl:ml-10',
-                index === sponsorsList.length - 1 && 'mr-5 xl:mr-10'
-              ]"
-              >{{ sponsor.rank }} SPONSOR</span
-            >
-            <img
-              :alt="sponsor.alt"
-              :src="sponsor.src"
-              width="130"
-              height="60"
-              class="h-12 w-22 xl:h-14 xl:w-26 object-contain object-left"
-              :class="[
-                index === 0 && 'ml-5 xl:ml-10',
-                index === sponsorsList.length - 1 && 'mr-5 xl:mr-10'
-              ]"
-            />
+          <div
+            class="relative z-10 inline-block"
+            v-for="(sponsor, index) in sponsorsList"
+            :key="index"
+          >
+            <a :href="`/sponsors#${sponsor.id}`" target="_self">
+              <span
+                class="text-terminal-secondary/80 uppercase text-base"
+                :class="[
+                  index === 0 && 'ml-5 xl:ml-10',
+                  index === sponsorsList.length - 1 && 'mr-5 xl:mr-10'
+                ]"
+                >{{ sponsor.rank }} SPONSOR</span
+              >
+              <img
+                :alt="sponsor.alt"
+                :src="sponsor.src"
+                width="130"
+                height="60"
+                class="h-12 w-22 xl:h-14 xl:w-26 object-contain object-left"
+                :class="[
+                  index === 0 && 'ml-5 xl:ml-10',
+                  index === sponsorsList.length - 1 && 'mr-5 xl:mr-10'
+                ]"
+              />
             </a>
           </div>
         </div>

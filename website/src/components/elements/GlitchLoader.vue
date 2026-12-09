@@ -1,7 +1,7 @@
 <template>
   <div
     id="loader"
-    class="fixed top-0 left-0 w-full h-full z-[1000] bg-black flex justify-center flicker crt"
+    class="fixed top-0 left-0 w-full h-full z-1000 bg-black flex justify-center flicker crt"
   >
     <svg>
       <defs>
@@ -14,11 +14,11 @@
     <div class="container justify-center">
       <header
         data-content="Website is loading"
-        class="font-alternate text-center items-center whitespace-nowrap !mx-auto"
+        class="font-alternate text-center items-center whitespace-nowrap mx-auto!"
       >
         <span>website is loading</span>
       </header>
-      <div class="random-letters !mb-3 text-center flex justify-center !mx-auto text-2xl">
+      <div class="random-letters mb-3! text-center flex justify-center mx-auto! text-2xl">
         <div class="random-letters_letter">
           <p>G</p>
           <p>3</p>

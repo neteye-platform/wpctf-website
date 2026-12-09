@@ -1,10 +1,10 @@
 <template>
   <div>
     <div
-      class="form-container success relative z-20 terminal-box text-terminal-text text-xl px-5 pb-4 pt-4 !leading-none backdrop-blur-sm formatted-text font-terminal"
+      class="form-container success relative z-20 terminal-box text-terminal-text text-xl px-5 pb-4 pt-4 leading-none! backdrop-blur-xs formatted-text font-terminal"
     >
       <div class="leading-4">+---Registration-Form-------------------------+</div>
-      <div class="left-start right-end !px-7">
+      <div class="left-start right-end px-7!">
         <div v-if="uiState === 'loading'" class="pt-7 pb-7 text-start">
           <div>[.] Preparing your registration access...</div>
         </div>
@@ -32,7 +32,7 @@
       <button
         v-if="uiState === 'error'"
         type="button"
-        class="button hover:text-white uppercase flex justify-between w-full left-start right-end !p-4 !px-7"
+        class="button hover:text-white uppercase flex justify-between w-full left-start right-end p-4! px-7!"
         @click="getRegistrationLink"
       >
         <span class="flex">Retry</span>
@@ -185,6 +185,8 @@ onMounted(() => {
 </script>
 
 <style lang="postcss">
+@reference '../../assets/css/main.css';
+
 .hint {
   max-width: 23.5rem;
 }

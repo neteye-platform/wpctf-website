@@ -1,6 +1,6 @@
 <template>
   <span
-    class="inline-flex justify-between items-center gap-x-4 text-terminal-main group transition-all !duration-300"
+    class="inline-flex justify-between items-center gap-x-4 text-terminal-main group transition-all duration-300!"
   >
     <svg
       viewBox="0 0 62 47"
@@ -41,12 +41,12 @@
     </svg>
     <span class="flex flex-col">
       <span
-        class="font-alternate text-2xl sm:text-3xl pt-2 !leading-none text-shadow-glow-medium group-hover:xl:!text-terminal-secondary"
+        class="font-alternate text-2xl sm:text-3xl pt-2 leading-none! text-shadow-glow-medium xl:group-hover:text-terminal-secondary!"
       >
         WP CTF 2026
       </span>
       <span
-        class="font-alternate text-base sm:text-lg !leading-none block mt-0 text-terminal-secondary text-shadow-glow-medium"
+        class="font-alternate text-base sm:text-lg leading-none! block mt-0 text-terminal-secondary text-shadow-glow-medium"
       >
         play. pwn. peak.
       </span>

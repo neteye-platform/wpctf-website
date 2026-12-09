@@ -5,7 +5,7 @@
     data-scroll="gallery"
   >
     <div class="absolute top-0 left-0 w-full h-full section-bg -z-10"></div>
-    <WordDecoration class="!text-terminal-secondary/30" />
+    <WordDecoration class="text-terminal-secondary/30!" />
     <div class="grid gap-y-5 xl:gap-y-12 grid-cols-4 xl:grid-cols-8 px-5 xl:px-10 pt-5 xl:pt-16">
       <div
         class="col-span-4 xl:col-span-2 flex flex-col order-2 xl:order-1 pb-4 xl:pb-0 pt-10 xl:pt-0"
@@ -80,7 +80,7 @@
         </h2>
       </div>
     </div>
-    <WordDecoration class="!text-terminal-secondary/30 md:pt-40" />
+    <WordDecoration class="text-terminal-secondary/30! md:pt-40" />
   </section>
 </template>
 
@@ -89,6 +89,8 @@ import WordDecoration from '@/components/elements/WordDecoration.vue'
 </script>
 
 <style lang="postcss" scoped>
+@reference '../assets/css/main.css';
+
 .link-svg:hover svg path {
   @apply fill-terminal-text;
 }

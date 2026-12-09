@@ -75,6 +75,8 @@ function decline() {
 </script>
 
 <style lang="postcss" scoped>
+@reference '../assets/css/main.css';
+
 /* Above the .dirty-screen texture overlay in App.vue (z-index 99999). */
 #cookie-container {
   z-index: 100000;
@@ -99,7 +101,7 @@ function decline() {
 .cookie-link {
   &:hover,
   &:focus-visible {
-    @apply text-[#FF8AC9] outline-none;
+    @apply text-[#FF8AC9] outline-hidden;
   }
 }
 

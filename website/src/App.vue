@@ -1,6 +1,6 @@
 <template>
   <!-- opaque background so the dirty-screen overlays blend against it -->
-  <main class="relative z-20 !transition-all bg-[#0F0F0F]">
+  <main class="relative z-20 transition-all! bg-[#0F0F0F]">
     <div class="dirty-screen">
       <div class="dirty-screen1"></div>
       <div class="dirty-screen2"></div>

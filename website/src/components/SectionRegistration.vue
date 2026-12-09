@@ -1,7 +1,7 @@
 <template>
   <section
     id="registration"
-    class="bg-[#0F0F0F] flex flex-col w-full px-5 xl:pl-0 xl:pr-10 relative overflow-hidden !mt-0 x z-40 crt pt-32 pb-32 md:pb-60 md:pt-60"
+    class="bg-[#0F0F0F] flex flex-col w-full px-5 xl:pl-0 xl:pr-10 relative overflow-hidden mt-0! x z-40 crt pt-32 pb-32 md:pb-60 md:pt-60"
     data-scroll="register"
   >
     <div class="w-full flex justify-center sm:max-w-xl xl:max-w-full mx-auto">
@@ -23,7 +23,7 @@
       </div>
 
       <div
-        class="flex text-white flex-col w-full xl:w-128 self-center registration-container text-center"
+        class="flex text-white flex-col w-full xl:w-144 self-center registration-container text-center"
         v-else
       >
         <div class="w-full">
@@ -36,7 +36,7 @@
 
           <div class="text-terminal-text text-3xl text relative text-shadow-glow-low">
             <div
-              class="relative z-20 text-left text-terminal-text text-xl !leading-6 formatted-text font-terminal w-fit mx-auto"
+              class="relative z-20 text-left text-terminal-text text-xl leading-6! formatted-text font-terminal w-fit mx-auto"
             >
               <div>+--------------------------------------------------+</div>
               <div class="flex justify-between">
@@ -72,30 +72,5 @@ function isRegistrationOpen() {
 <style lang="postcss" scoped>
 .registration-title::before {
   left: 20%;
-}
-
-.button {
-  @apply inline-flex h-10 items-center px-7 text-xl relative;
-
-  &--white {
-    &:hover {
-      @apply !bg-terminal-text/40 !text-terminal-text;
-    }
-  }
-
-  &--transparent {
-    &:after {
-      content: '';
-      @apply absolute top-0 left-0 w-full h-full -z-10;
-    }
-
-    &:hover {
-      @apply text-terminal-text;
-
-      &:after {
-        @apply border-2 border-terminal-bg;
-      }
-    }
-  }
 }
 </style>

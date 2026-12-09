@@ -1,5 +1,5 @@
 <template>
-  <section id="sponsors-section" class="flex flex-col w-full !mt-0 crt" data-scroll="sponsors">
+  <section id="sponsors-section" class="flex flex-col w-full mt-0! crt" data-scroll="sponsors">
     <NavHeader class="px-5 xl:px-10" />
     <div class="grid grid-cols-12 px-5 xl:px-10 xl:mb-16 xl:mt-16 mt-4 mb-4">
       <div class="col-span-3 flex xl:visible"></div>
@@ -33,7 +33,7 @@
             rel="noopener"
           >
             <div
-              class="text-xl mb-4 mt-0 !leading-none block text-terminal-secondary font-terminal uppercase group-hover:xl:!text-white group-hover:xl:!opacity-80"
+              class="text-xl mb-4 mt-0 leading-none! block text-terminal-secondary font-terminal uppercase xl:group-hover:text-white! xl:group-hover:opacity-80!"
             >
               Platinum sponsor
             </div>
@@ -76,7 +76,7 @@
 
       <div class="col-span-12 xl:col-span-12 w-full flex justify-center text-shadow-glow-medium">
         <div
-          class="relative h-[fit-content] w-full text-terminal-text text-1.5xl xl:text-xl pb-4 pt-4 backdrop-blur-sm formatted-text font-terminal"
+          class="relative h-[fit-content] w-full text-terminal-text text-1.5xl xl:text-xl pb-4 pt-4 backdrop-blur-xs formatted-text font-terminal"
         >
           <div class="horizontal-divider mb-2 xl:block"></div>
         </div>
@@ -93,7 +93,7 @@
             rel="noopener"
           >
             <div
-              class="text-xl mb-4 mt-0 !leading-none block text-terminal-secondary font-terminal uppercase group-hover:xl:!text-white group-hover:xl:!opacity-80"
+              class="text-xl mb-4 mt-0 leading-none! block text-terminal-secondary font-terminal uppercase xl:group-hover:text-white! xl:group-hover:opacity-80!"
             >
               Platinum sponsor
             </div>
@@ -146,7 +146,7 @@
             rel="noopener"
           >
             <div
-              class="text-xl mb-4 mt-0 !leading-none block text-terminal-secondary font-terminal uppercase group-hover:xl:!text-white group-hover:xl:!opacity-80"
+              class="text-xl mb-4 mt-0 leading-none! block text-terminal-secondary font-terminal uppercase xl:group-hover:text-white! xl:group-hover:opacity-80!"
             >
               Silver sponsor
             </div>
@@ -189,7 +189,7 @@
             rel="noopener"
           >
             <div
-              class="text-xl mb-4 mt-0 !leading-none block text-terminal-secondary font-terminal uppercase group-hover:xl:!text-white group-hover:xl:!opacity-80"
+              class="text-xl mb-4 mt-0 leading-none! block text-terminal-secondary font-terminal uppercase xl:group-hover:text-white! xl:group-hover:opacity-80!"
             >
               Silver sponsor
             </div>
@@ -234,7 +234,7 @@
             rel="noopener"
           >
             <div
-              class="text-xl mb-4 mt-0 !leading-none block text-terminal-secondary font-terminal uppercase group-hover:xl:!text-white group-hover:xl:!opacity-80"
+              class="text-xl mb-4 mt-0 leading-none! block text-terminal-secondary font-terminal uppercase xl:group-hover:text-white! xl:group-hover:opacity-80!"
             >
               Silver sponsor
             </div>
@@ -281,7 +281,7 @@
             rel="noopener"
           >
             <div
-              class="text-xl mb-4 mt-0 !leading-none block text-terminal-secondary font-terminal uppercase group-hover:xl:!text-white group-hover:xl:!opacity-80"
+              class="text-xl mb-4 mt-0 leading-none! block text-terminal-secondary font-terminal uppercase xl:group-hover:text-white! xl:group-hover:opacity-80!"
             >
               Silver sponsor
             </div>
@@ -353,7 +353,7 @@
         class="col-span-12 xl:col-span-12 w-full flex justify-center text-shadow-glow-medium mb-64"
       >
         <div
-          class="relative h-[fit-content] w-full text-terminal-text text-1.25xl xl:text-xl pb-4 pt-4 backdrop-blur-sm formatted-text font-terminal"
+          class="relative h-[fit-content] w-full text-terminal-text text-1.25xl xl:text-xl pb-4 pt-4 backdrop-blur-xs formatted-text font-terminal"
         >
           <div class="horizontal-divider mb-2 xl:block"></div>
         </div>
@@ -367,6 +367,8 @@ import NavHeader from '@/components/navigation/NavHeader.vue'
 </script>
 
 <style lang="postcss" scoped>
+@reference '../assets/css/main.css';
+
 .sponsor-logo {
   @apply block h-24 w-auto mb-8;
 }

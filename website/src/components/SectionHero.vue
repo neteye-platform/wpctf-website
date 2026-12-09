@@ -1,7 +1,7 @@
 <template>
   <section
     id="hero-section"
-    class="relative flex flex-col w-full !mt-0 xl:h-screen xl:min-h-[59.5rem] crt"
+    class="relative flex flex-col w-full mt-0! xl:h-screen xl:min-h-[59.5rem] crt"
     data-scroll="hero"
   >
     <NavHeader class="px-5 xl:px-10" />
@@ -17,7 +17,7 @@
         WP CTF 2026
       </h1>
     </div>
-    <div class="grid grid-cols-4 xl:grid-cols-8 px-5 xl:px-10 flex-grow">
+    <div class="grid grid-cols-4 xl:grid-cols-8 px-5 xl:px-10 grow">
       <div
         class="col-span-4 xl:col-span-4 flex items-end justify-end pt-12 xl:pt-0 xl:pb-8 pb-8 order-2 xl:order-1 text-shadow-glow-medium"
       >
@@ -28,7 +28,7 @@
         class="col-span-4 xl:col-span-4 lg:justify-end flex order-1 xl:order-2 text-shadow-glow-low"
       >
         <p
-          class="max-w-[40rem] lg:max-w-[75ch] text-terminal-secondary text-1.5xl lg:text-3xl font-normal text relative !leading-none gap-y-8 lg:text-right"
+          class="max-w-[40rem] lg:max-w-[75ch] text-terminal-secondary text-1.5xl lg:text-3xl font-normal text relative leading-none! gap-y-8 lg:text-right"
         >
           <span class="block"
             >The WP capture the flag is back for another thrilling round on

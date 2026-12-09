@@ -276,28 +276,9 @@ function scrollPageTo(target: string): void {
 </script>
 
 <style lang="postcss" scoped>
+@reference '../../assets/css/main.css';
+
 .button {
   @apply inline-flex h-10 items-center px-7 text-xl relative;
-
-  &--white {
-    &:hover {
-      @apply !bg-terminal-text/40 !text-terminal-text;
-    }
-  }
-
-  &--transparent {
-    &:after {
-      content: '';
-      @apply absolute top-0 left-0 w-full h-full -z-10;
-    }
-
-    &:hover {
-      @apply text-terminal-text;
-
-      &:after {
-        @apply border-2 border-terminal-bg;
-      }
-    }
-  }
 }
 </style>

@@ -1,5 +1,12 @@
 # Changelog
 
+## [2026.5.2](https://github.com/neteye-platform/wpctf-website/compare/v2026.5.1...v2026.5.2) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** update all non-major dependencies ([#115](https://github.com/neteye-platform/wpctf-website/issues/115)) ([065b300](https://github.com/neteye-platform/wpctf-website/commit/065b3003f27e706bfc1cf83a49e4581c04b497fa))
+
 ## [2026.5.1](https://github.com/neteye-platform/wpctf-website/compare/v2026.5.0...v2026.5.1) (2026-11-19)
 
 

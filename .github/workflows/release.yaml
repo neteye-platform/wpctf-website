@@ -11,7 +11,7 @@ jobs:
       contents: read
       packages: write
 
-    uses: neteye-platform/repo-commons/.github/workflows/build-docker-image.yaml@f5ab1c0368138598c023987454858b9e3f6a2ef1 # main
+    uses: neteye-platform/repo-commons/.github/workflows/build-docker-image.yaml@92ca5049106d545d21295f5fb3c4a41d33f806a6 # main
     with:
       working-directory: "."
       dockerfile-path: "./Dockerfile"

@@ -1,0 +1,13 @@
+vulnerabilities:
+  - id: CVE-2024-9506
+    purls:
+      - pkg:npm/vue
+    statement: >-
+      Vue 2 has no fixed release. Templates are compiled at build time, so the
+      runtime build ships no template parser.
+  - id: CVE-2026-144409
+    purls:
+      - pkg:npm/vue-i18n
+    statement: >-
+      vue-i18n 8 has no fixed release. The package is declared but never
+      imported, so it is not in the bundle.

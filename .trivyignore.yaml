@@ -1,0 +1,7 @@
+vulnerabilities:
+  - id: CVE-2024-9506
+    purls:
+      - pkg:npm/vue
+    statement: >-
+      Vue 2 has no fixed release. Only the nested copy pulled by vue-shell is
+      affected; the site itself uses Vue 3.
